@@ -1,0 +1,27 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database files
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.s3db
+*.sl3
+db.sqlite3
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# JetBrains IDEs (PyCharm / IntelliJ)
+.idea/
+*.iml
+
+# Django / environment files
+.env
+local_settings.py
