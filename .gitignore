@@ -9,12 +9,17 @@ venv/
 ENV/
 env/
 
-# Django stuff
+# Django / Database files
 *.log
 local_settings.py
-db.sqlite3
-db.sqlite3-journal
-media/
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite3-journal
+*.db
+*.db3
+*.db-journal
+*.db3-journal
 
 # IDE / OS files
 .idea/
