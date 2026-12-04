@@ -5,4 +5,7 @@ __pycache__/
 .idea/
 .vscode/
 db.sqlite3
-.env
+*.sqlite
+*.sqlite3
+*.db
+*.db3
