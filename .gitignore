@@ -4,5 +4,13 @@ venv/
 .venv/
 .idea/
 .vscode/
-db.sqlite3
 .env
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.sqlite-journal
+*.sqlite3-journal
+*.db-journal
