@@ -1,0 +1,7 @@
+venv/
+.idea/
+__pycache__/
+db.sqlite3
+.sqlite
+.db
+.db3
