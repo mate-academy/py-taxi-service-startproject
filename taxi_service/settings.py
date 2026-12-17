@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'taxi',
 ]
 
+AUTH_USER_MODEL = 'taxi.Driver'
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -127,4 +129,4 @@ MAILERS = {
     },
 }
 
-AUTH_USER_MODEL = 'taxi.Driver'
+
