@@ -4,5 +4,8 @@ venv/
 __pycache__/
 *.py[cod]
 *$py.class
+*.sqlite
+*.sqlite3
+*.db3
 db.sqlite3
 .DS_Store
