@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+*.iml
+.env
+.DS_Store
+venv/
+.pytest_cache/
+**__pycache__/
+tests/*.txt
+*.sqlite3
+*.db3
+*.pyc
