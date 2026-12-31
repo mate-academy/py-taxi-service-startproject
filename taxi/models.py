@@ -29,7 +29,6 @@ class Car(models.Model):
         Manufacturer,
         on_delete=models.CASCADE,
         related_name="cars",
-        blank=True,
     )
     drivers = models.ManyToManyField(
         settings.AUTH_USER_MODEL,

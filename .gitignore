@@ -4,3 +4,5 @@ __pycache__/
 *.py[cod]
 *.sqlite3
 idea
+*.sqlite
+*.db3
