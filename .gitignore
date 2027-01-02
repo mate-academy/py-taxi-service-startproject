@@ -2,6 +2,9 @@ venv/
 .venv/
 __pycache__/
 *.py[cod]
+*.sqlite3
+*.sqlite
+*.db3
 db.sqlite3
 .idea/
 .vscode/

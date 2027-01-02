@@ -5,21 +5,21 @@ from .models import Manufacturer, Driver, Car
 
 @admin.register(Driver)
 class DriverAdmin(UserAdmin):
-    model = Driver
-    list_display = ("username", "first_name", "last_name", "email", "license_number")
+    list_display = UserAdmin.list_display + ("license_number",)
     fieldsets = UserAdmin.fieldsets + (
-        (None, {"fields": ("license_number",)}),
+        ("Additional info", {"fields": ("license_number",)}),
     )
-
     add_fieldsets = UserAdmin.add_fieldsets + (
-        (
         (
             "Additional info",
             {
-                "fields": ("first_name", "last_name", "license_number"),
+                "fields": (
+                    "first_name",
+                    "last_name",
+                    "license_number",
+                )
             },
         ),
-        )
     )
 
 
